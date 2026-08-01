@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            background-color: #4F46E5;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+         width:200px;
+         height:60px;
+         border-radius: 12px;
+transition: 0.3s;
+            cursor: pointer;
+        }
+    
+/* Center */
+.container{
+    perspective:1000px;
+}
+
+/* Button */
+.btn{
+    position:relative;
+    width:240px;
+    height:70px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+    color:#fff;
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:1px;
+    cursor:pointer;
+    transform-style:preserve-3d;
+    box-shadow:
+    0 10px 0 #312E81,
+    0 20px 40px rgba(79,70,229,.4);
+    transition:.35s ease;
+}
+
+/* Shine Effect */
+.btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:60%;
+    height:100%;
+    background:rgba(255,255,255,.4);
+    transform:skewX(-30deg);
+    transition:.6s;
+}
+
+/* Hover */
+.btn:hover{
+
+    transform:
+    rotateX(15deg)
+    rotateY(-15deg)
+    translateY(-12px)
+    scale(1.05);
+
+    box-shadow:
+    0 18px 0 #312E81,
+    0 35px 60px rgba(99,102,241,.6);
+
+}
+
+/* Shine Animation */
+.btn:hover::before{
+    left:140%;
+}
+
+/* Click Effect */
+.btn:active{
+
+    transform:
+    translateY(5px);
+
+    box-shadow:
+    0 4px 0 #312E81,
+    0 8px 20px rgba(0,0,0,.3);
+
+}
+        </style>
+</head>
+<body>
+    <button>Contact Us  </button>
+     <div class="container">
+        <button class="btn">Get Started 🚀</button>
+    </div>
+</body>
+</html>
